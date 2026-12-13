@@ -2,12 +2,12 @@ import type { UserConfig } from './types.ts';
 
 export const defaultConfig: UserConfig = {
   // A. Site Identity
-  title:       'Tiny',
-  description: 'A tiny publishing theme for Astro.',
+  title:       "Dodo",
+  description: 'A simple blog for posting things whenever i feel like it.',
   locale:      'en',
 
   author: {
-    name: 'Your Name',
+    name: 'Dodo',
   },
 
   // B. Navigation
@@ -19,10 +19,10 @@ export const defaultConfig: UserConfig = {
   ],
 
   footerLinks: [
-    { label: 'Now',      url: '/now' },
-    { label: 'Colophon', url: '/colophon' },
-    { label: 'Docs',     url: '/docs' },
-    { label: 'RSS',      url: '/rss.xml' },
+   // { label: 'Now',      url: '/now' },
+    // { label: 'Colophon', url: '/colophon' },
+    // { label: 'Docs',     url: '/docs' },
+    { label: 'RSS',      url: '/rss.xml' }
   ],
 
   socialLinks: [],
