@@ -1,11 +1,11 @@
 ---
-title: Tiny
-description: A minimalist, content-first publishing theme for Astro.
+title: Dodo
+description: A simple blog for posting things whenever i feel like it.
 locale: en
 author:
-  name: Your Name
-  url: https://example.com
-  avatar: /images/avatar.svg
+  name: Dodo
+  url: https://justdodogames.github.io
+  avatar: /images/ralsei.svg
 headerLinks:
   - label: Blog
     url: /posts
@@ -14,20 +14,12 @@ headerLinks:
   - label: About
     url: /about
 footerLinks:
-  - label: Now
-    url: /now
-  - label: Colophon
-    url: /colophon
-  - label: Docs
-    url: /docs
   - label: RSS
     url: /rss.xml
 socialLinks:
-  - label: Mastodon
-    url: https://mastodon.social
   - label: GitHub
-    url: https://github.com/thelocalhoststudio/tiny
-footerCredits: Built with Tiny
+    url: https://github.com/justdodogames
+footerCredits: Blog design used from Tiny
 browse:
   dimensions:
     - key: tags
